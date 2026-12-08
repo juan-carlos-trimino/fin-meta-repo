@@ -1,6 +1,5 @@
 {
   "projects": {
     "fin-finance": "git@github.com:juan-carlos-trimino/fin-finance.git",
-    "fin-finance-admin": "git@github.com:juan-carlos-trimino/fin-finance-admin.git"
   }
 }
